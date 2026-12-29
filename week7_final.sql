@@ -23,8 +23,8 @@
 -- - Buyer Opportunity: 98% or lower. On average, buyers pay less than asking.
 -- - Balanced Market: between 98% and 101%. Homes sell close to asking.
 -- - Data filters: active prices under $50,000 are left out because some look like monthly rents, and
--- sales below half or above double the list price are left out of the ratio because they are likely
--- typos.
+--   sales below half or above double the list price are left out of the ratio because they are likely
+--   typos.
 
 -- A "major city" has 5+ active listings and 100+ sales, so one unusual home
 -- cannot decide its label.
