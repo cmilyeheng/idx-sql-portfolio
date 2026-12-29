@@ -19,9 +19,12 @@
 -- How I defined each market label:
 -- I used the sale-to-list ratio (final sale price as a percent of asking price),
 -- because it shows directly whether buyers or sellers have more leverage.
--- - Competitive Market: 101% or higher. Homes usually sell above asking.
--- - Buyer Opportunity: 98% or lower. Buyers usually pay less than asking.
+-- - Competitive Market: 101% or higher. On average, homes sell above asking.
+-- - Buyer Opportunity: 98% or lower. On average, buyers pay less than asking.
 -- - Balanced Market: between 98% and 101%. Homes sell close to asking.
+-- - Data filters: active prices under $50,000 are left out because some look like monthly rents, and
+-- sales below half or above double the list price are left out of the ratio because they are likely
+-- typos.
 
 -- A "major city" has 5+ active listings and 100+ sales, so one unusual home
 -- cannot decide its label.
