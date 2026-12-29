@@ -1,0 +1,39 @@
+"competitive_rank","city","active_listings","avg_active_price","homes_sold","avg_sold_price","sale_to_list_pct","listings_with_open_house","market_label"
+1,Oakland,11,706273,1241,1034865.0,114.3,0,Competitive Market
+2,San Mateo,6,1637833,257,1822976.0,105.4,0,Competitive Market
+3,San Carlos,5,1645000,108,2293651.0,105.2,0,Competitive Market
+4,Mountain View,6,2007167,128,2042702.0,104.7,1,Competitive Market
+5,Santa Clara,7,1684571,182,1572491.0,103.7,0,Competitive Market
+6,San Jose,33,1542515,1610,1496140.0,102.0,0,Competitive Market
+7,Santa Cruz,9,2374222,206,1591115.0,101.5,1,Competitive Market
+8,Los Gatos,7,3897000,158,2647150.0,101.3,0,Competitive Market
+9,Concord,5,819600,517,772854.0,101.1,0,Competitive Market
+10,Walnut Creek,5,724600,648,1107474.0,100.6,0,Balanced Market
+11,San Bernardino,5,578400,667,513270.0,100.4,0,Balanced Market
+12,Morgan Hill,5,1866400,149,1483001.0,100.3,1,Balanced Market
+13,Oroville,9,536667,257,324576.0,100.0,0,Balanced Market
+14,Los Angeles,96,5672323,4260,1672162.0,100.0,1,Balanced Market
+15,Gilroy,6,1270833,153,1159542.0,100.0,0,Balanced Market
+16,Lancaster,8,399000,732,485721.0,99.9,0,Balanced Market
+17,Hesperia,6,513667,513,485091.0,99.9,0,Balanced Market
+18,Menifee,8,857000,908,568422.0,99.7,0,Balanced Market
+19,Hemet,10,260277,760,415227.0,99.7,1,Balanced Market
+20,Apple Valley,5,474400,540,458438.0,99.6,0,Balanced Market
+21,San Diego,11,988182,4620,1172554.0,99.5,0,Balanced Market
+22,Temecula,7,1746143,753,884352.0,99.4,0,Balanced Market
+23,Woodland Hills,5,3373200,403,1387878.0,99.4,0,Balanced Market
+24,Brentwood,6,1613500,340,820376.0,99.2,0,Balanced Market
+25,Paso Robles,5,3934800,321,864275.0,99.1,0,Balanced Market
+26,Crestline,5,359400,152,393405.0,98.6,0,Balanced Market
+27,Big Bear City,7,599286,120,514508.0,97.7,0,Buyer Opportunity
+28,Indio,18,283243,549,559722.0,97.6,0,Buyer Opportunity
+29,La Jolla,6,10763667,288,2779990.0,97.4,0,Buyer Opportunity
+30,Newport Beach,6,5902333,369,4425684.0,97.3,0,Buyer Opportunity
+31,Yucca Valley,8,650875,222,425131.0,97.2,0,Buyer Opportunity
+32,"29 Palms",9,245399,141,253202.0,97.0,0,Buyer Opportunity
+33,Lake Arrowhead,13,887154,246,755508.0,96.9,1,Buyer Opportunity
+34,Big Bear Lake,5,1564000,137,742313.0,96.7,0,Buyer Opportunity
+35,Palm Desert,10,799900,884,741643.0,96.6,0,Buyer Opportunity
+36,Laguna Beach,8,20124125,182,4370294.0,96.5,0,Buyer Opportunity
+37,Beverly Hills,7,12633286,182,6867496.0,96.1,0,Buyer Opportunity
+38,Malibu,14,11274143,108,5697006.0,94.3,0,Buyer Opportunity
